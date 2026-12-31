@@ -8,15 +8,9 @@ Use this repository for the canonical source and project scaffolding. For the Cl
 
 ## How Team RAM operates
 
-```text
-Task and acceptance criteria
-  → Repository context and available evidence
-  → Accountable owner and relevant specialists
-  → Implementation and review
-  → Executed checks, result, and remaining limits
-```
+[![Agree on a test, implement the change with one owner, then review and test it. Report failures and untested areas alongside passing results.](docs/images/team-ram-workflow.svg)](docs/images/team-ram-workflow.svg)
 
-This is the delivery contract, not evidence that agents have run. A bounded correction can keep one owner and a targeted check. Larger changes add independent review; protected operations retain their human approval requirements. See the [adaptive workflow](.opencode/contracts/adaptive-workflow.md).
+Start with the acceptance criteria and the relevant source files. One owner coordinates implementation with the specialists the task needs. The handoff lists the checks that actually ran, their results and any remaining risks. A bounded correction can keep one owner and a targeted check. Larger changes add independent review; protected operations retain their human approval requirements. See the [adaptive workflow](.opencode/contracts/adaptive-workflow.md).
 
 ## What the harness does
 
